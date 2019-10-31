@@ -25,3 +25,10 @@ With a reference later in the document defining the URL location:
 With a reference later in the document defining the URL location:
 
 [id]: https://octodex.github.com/images/dojocat.jpg  "The Dojocat"
+
+
+
+![Alt text][id]
+
+With a reference later in the document defining the URL location:
+[id]:https://user-images.githubusercontent.com/57135423/67941158-13db1a00-fbfb-11e9-8636-996244f139da.jpg
